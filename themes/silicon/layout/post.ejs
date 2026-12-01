@@ -19,7 +19,7 @@
       </div>
     <% } %>
   </header>
-  <div class="article-shell">
+  <div class="<%= page.toc === false ? 'article-body' : 'article-shell' %>">
     <% if (page.toc !== false) { %>
       <aside class="toc">
         <strong>目录</strong>

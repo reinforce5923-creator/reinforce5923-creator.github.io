@@ -4,5 +4,5 @@
   <meta name="description" content="<%= config.description %>">
   <title><%= page.title ? page.title + ' | ' + config.title : config.title %></title>
   <link rel="alternate" type="application/atom+xml" title="<%= config.title %>" href="<%- url_for('/atom.xml') %>">
-  <%- css('css/style.css') %>
+  <link rel="stylesheet" href="<%- url_for('/css/style.css') %>?v=20261201-2">
 </head>
