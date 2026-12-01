@@ -547,6 +547,10 @@ img {
   font-size: 1.02rem;
 }
 
+.article-shell > .article-content:only-child {
+  grid-column: 1 / -1;
+}
+
 .page-posts {
   margin-top: 42px;
 }
